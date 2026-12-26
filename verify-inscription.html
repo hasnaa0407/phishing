@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233f">
+  <title>Simulation de sensibilisation — Phishing</title>
+  <style>
+    :root { color-scheme: light; --navy:#10233f; --blue:#1769aa; --pale:#eef5fb; --ink:#243247; --muted:#617086; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:#f3f6fa; color:var(--ink); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+    header { background:var(--navy); color:white; padding:22px 20px; }
+    .head { max-width:850px; margin:auto; display:flex; align-items:center; gap:14px; }
+    .logo { width:42px;height:42px;border:1px solid #ffffff66;border-radius:10px;display:grid;place-items:center;font-weight:800;letter-spacing:-1px; }
+    header strong { display:block;font-size:17px;letter-spacing:.2px; }
+    header small { color:#d4e1ef; }
+    main { max-width:760px; margin:48px auto; padding:0 18px; }
+    .card { background:white; border:1px solid #e1e7ef; border-radius:18px; padding:clamp(24px,5vw,42px); box-shadow:0 12px 35px #19345412; }
+    .tag { display:inline-flex;align-items:center;gap:8px;background:#e8f5ee;color:#17643b;border-radius:99px;padding:6px 12px;font-size:13px;font-weight:700; }
+    h1 { color:var(--navy);font-size:clamp(27px,5vw,38px);line-height:1.2;margin:20px 0 14px; }
+    p { margin:12px 0; }
+    .lead { font-size:18px;color:#43536a; }
+    .rule { height:1px;background:#e7ecf2;margin:26px 0; }
+    h2 { color:var(--navy);font-size:19px;margin:24px 0 10px; }
+    ul { padding-left:22px; }
+    li { margin:8px 0; }
+    .callout { background:var(--pale);border-left:4px solid var(--blue);padding:16px 18px;border-radius:8px;margin:20px 0; }
+    .callout strong { color:var(--navy); }
+    .check { display:grid;grid-template-columns:28px 1fr;gap:10px;margin:12px 0; }
+    .num { width:26px;height:26px;border-radius:50%;background:#e7eff8;color:#174f83;display:grid;place-items:center;font-weight:700;font-size:13px; }
+    footer { text-align:center;color:var(--muted);font-size:13px;padding:0 18px 34px; }
+    @media (max-width:520px) { main {margin:24px auto;} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="head">
+      <div class="logo" aria-hidden="true">CS</div>
+      <div><strong>Parcours de sensibilisation</strong><small>Cybersécurité · Apprendre à repérer le phishing</small></div>
+    </div>
+  </header>
+  <main>
+    <article class="card">
+      <span class="tag">✓ Simulation pédagogique</span>
+      <h1>Bien joué… ou presque !</h1>
+      <p class="lead">Vous venez d’interagir avec un lien intégré à un message de bienvenue.</p>
+      <p>Il s’agissait d’une <strong>simulation de phishing</strong> organisée dans un but de sensibilisation. Aucun compte n’a été connecté et aucune donnée personnelle ou aucun mot de passe n’a été demandé ou collecté.</p>
+      <div class="rule"></div>
+      <h2>Ce qu’il fallait vérifier</h2>
+      <div class="check"><span class="num">1</span><div><strong>L’adresse de l’expéditeur</strong><br>Un nom connu ne suffit pas : vérifiez l’adresse complète et le domaine.</div></div>
+      <div class="check"><span class="num">2</span><div><strong>La destination du lien</strong><br>Avant de cliquer, examinez l’URL réelle et assurez-vous qu’elle correspond au service annoncé.</div></div>
+      <div class="check"><span class="num">3</span><div><strong>La cohérence du message</strong><br>Un message peut sembler parfaitement normal et rester frauduleux. Vérifiez les demandes inattendues par un autre canal.</div></div>
+      <div class="callout"><strong>À retenir :</strong> le contexte, le ton familier et la connaissance de l’expéditeur peuvent rendre un message crédible. Ils ne prouvent pas son authenticité.</div>
+      <h2>Petit défi entre cyber-étudiants</h2>
+      <p>Avant de conclure qu’un mail est légitime, prenez quelques secondes pour examiner ses en-têtes, l’adresse d’envoi et les URL. Ne vous fiez pas uniquement au nom affiché.</p>
+      <p><strong>Merci d’avoir participé !</strong> Vous pouvez maintenant partager les indices qui vous ont paru suspects avec le groupe.</p>
+    </article>
+  </main>
+  <footer>Exercice de sensibilisation — aucun identifiant ni renseignement personnel n’est collecté.</footer>
+</body>
+</html>
